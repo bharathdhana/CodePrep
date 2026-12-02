@@ -4,11 +4,6 @@ public class MoveAllZerosToEnd {
     static void main(String[] args) {
         int[] arr = {0, 1, 0, 3, 12};
         Arrays.sort(arr);
-
-//        for (int num : arr) {
-//            System.out.print(num + " ");
-//        }
-//        System.out.println();
         int left = 0;
 
         for (int i = 0; i < arr.length; i++) {

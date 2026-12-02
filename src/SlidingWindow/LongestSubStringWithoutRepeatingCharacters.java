@@ -1,10 +1,12 @@
+package SlidingWindow;
+
 import java.util.HashSet;
 
 public class LongestSubStringWithoutRepeatingCharacters {
     static void main(String[] args) {
         String str = "abcabcbb";
 
-        // using HashSet
+        // using HashSet and sliding window
         HashSet<Character> window = new HashSet<>();
         int left = 0;
         int maxLen = 0;
